@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+venv/
+**/venv/
+env/
+**/env/
+
+# Environment Variables
+.env
+*.env
+
+# Node
+node_modules/
+
+# IDE
+.vscode/
+.idea/
+
+# Database
+*.sqlite3
+
+# Sensitive
+*.csv
+*.tar.gz
+venv_packages.txt
+
+# System
+.DS_Store
+Thumbs.db
